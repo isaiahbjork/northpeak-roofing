@@ -4,6 +4,10 @@ The website for a family-owned roofer in the Twin Cities: a home page, six servi
 
 ![The hero with the quote form, dragging the before/after slider, then the roof coming apart layer by layer as you scroll](docs/scroll.gif)
 
+**Case study (71 s)** · click the frame to play
+
+[![Northpeak Roofing case study video, 71 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/northpeak-roofing/case-study.mp4)
+
 **Live site:** https://isaiahbjork.github.io/northpeak-roofing/
 
 ## What's inside
