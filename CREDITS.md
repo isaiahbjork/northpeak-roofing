@@ -36,11 +36,11 @@ All photos were colour-graded with one shared grade (`tools/photos.py`) so the s
 
 **One photo per slot.** No photo appears in two places on the site, except that the three jobs on the roof-replacement page are the same jobs (and photos) shown on their city pages.
 
-## Branded crew, job, hail and team photos (Google Flow, round 4)
+## Branded crew, job, hail and team photos (Google Flow)
 
 Made with Google Flow (Nano Banana 2.1, free daily images) in December 2026, then graded with the shared grade in `tools/photos.py`. The method: find a real photo of the exact kind of shot (a roofing crew on a roof, a tear-off day with the truck and dump trailer, a drone shot of a finished roof, chalk-circled hail hits, an outdoor team headshot) on real roofing-company sites and image search, attach it to Flow as a style and composition reference together with the Northpeak logo, and ask for that shot with Northpeak's crew shirts, truck door, yard sign and styling. The references were used for style only: the people are invented, and no other company's name, logo or branding appears. Prompts are in `photos-incoming/flow/LOG.md`.
 
-| Used for | File (photos-incoming/flow/) |
+| Used for | Source file |
 |---|---|
 | Hero, desktop (three roofers nailing a course) | crew-row.jpg |
 | Hero, phones (snapping a chalk line) | crew-chalkline.jpg |
@@ -63,5 +63,4 @@ These are AI-generated images, not photos of real Northpeak jobs or staff.
 - **Original illustrations** (drawn in code in `src/svg/`): roof cross-section ("Anatomy of a Northpeak roof", 8 layers in IRC R905.2.8.5 order), map styling and labels, icon set, warranty badge, estimator shape glyphs, logo. The older illustrated hero, project houses and crew poster are retired from the pages; the generators stay in `src/svg/houses.mjs`.
 - **No badges or seals.** The proof strip under the hero states the business's own figures in type. No manufacturer, BBB or Google marks are used.
 - **Fonts:** Archivo (static Expanded 800 and SemiExpanded 600 instances cut from the variable font) and Public Sans, both SIL Open Font License, via the @fontsource npm packages. Inter (OFL) is used only on the cover images.
-- **Libraries:** GSAP 3 + ScrollTrigger (free license), Lenis (MIT), Vite (MIT), Playwright (Apache-2.0, screenshots and video only).
-- Northpeak Roofing & Exteriors, its staff, reviews, licence number and 555 phone number are fictional. The people in the photos are not Northpeak staff.
+- **Libraries:** GSAP 3 + ScrollTrigger (free license), Lenis (MIT), Vite (MIT), Playwright (Apache-2.0, live checks only).
