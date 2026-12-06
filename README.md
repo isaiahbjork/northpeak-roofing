@@ -33,7 +33,7 @@ Vite 8, vanilla JavaScript, GSAP 3 with ScrollTrigger, and Lenis. Every illustra
 
 ## How it's built
 
-- **Pages from content.** `scripts/gen.mjs` writes the home page, the city pages and the 404 from `src/content.mjs` (copy, cities, reviews, FAQs) and the SVG generators. `scripts/gen-services.mjs` writes the service pages. Edit content there, not in the HTML. The markup follows Client-First, and [WEBFLOW_PORT.md](WEBFLOW_PORT.md) maps it to Webflow classes, CMS collections and interactions.
+- **Pages from content.** `scripts/gen.mjs` writes the home page, the city pages and the 404 from `src/content.mjs` (copy, cities, reviews, FAQs) and the SVG generators. `scripts/gen-services.mjs` writes the service pages. Edit content there, not in the HTML. The markup follows Client-First, and [docs/webflow-port.md](docs/webflow-port.md) maps it to Webflow classes, CMS collections and interactions.
 - **One pricing model.** `src/estimate-calc.mjs` drives the instant estimate and the cost tables in the 2026 roof-cost article, so the two can never disagree.
 - **Photos as `<picture>`.** Every photo is AVIF, WebP and a small JPEG, written by `pic()` in `scripts/gen.mjs` with real dimensions. The hero is `fetchpriority="high"`. `scripts/photo-audit.mjs` fails the build if one photo fills two slots.
 - **Pixel-registered befores.** `tools/align.py` registers each before photo onto its after with SIFT features and a RANSAC homography (median reprojection error under 1 px), then crops both to the same frame.
