@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tools/.cap
+tools/.video
+photos-incoming/
+.DS_Store
